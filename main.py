@@ -7,7 +7,6 @@ instead of silently shipped.
 import os
 import shutil
 import struct
-import sys
 import zlib
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "entry.png")
